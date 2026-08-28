@@ -1,11 +1,11 @@
 {"1.2.0",
 [{<<"cf">>,{pkg,<<"cf">>,<<"0.3.1">>},1},
- {<<"erlware_commons">>,{pkg,<<"erlware_commons">>,<<"1.8.0">>},0}]}.
+ {<<"erlware_commons">>,{pkg,<<"erlware_commons">>,<<"1.9.1">>},0}]}.
 [
 {pkg_hash,[
  {<<"cf">>, <<"5CB902239476E141EA70A740340233782D363A31EEA8AD37049561542E6CD641">>},
- {<<"erlware_commons">>, <<"27052E495BD9322C86FCD29BAD6D6086368A41042F660B7FD29A393C44C7F659">>}]},
+ {<<"erlware_commons">>, <<"3EF1244D9E57C884A5B4A13CB59E51FCED282BF638E0BCC5386AC4294568314E">>}]},
 {pkg_hash_ext,[
  {<<"cf">>, <<"315E8D447D3A4B02BCDBFA397AD03BBB988A6E0AA6F44D3ADD0F4E3C3BF97672">>},
- {<<"erlware_commons">>, <<"77D445BA251A3DC8E180E6228E0547E7413A75924DD3BBB237B1D07C2C2C5024">>}]}
+ {<<"erlware_commons">>, <<"995313D2C57743E50E8597ACE165057762E9B9CF9F7A5F7E95EAFF631384E844">>}]}
 ].
